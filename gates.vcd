@@ -1,0 +1,59 @@
+$date
+	Wed Dec 23 19:59:35 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module gates_tb $end
+$var wire 1 ! Y_xor $end
+$var wire 1 " Y_or $end
+$var wire 1 # Y_not $end
+$var wire 1 $ Y_nor $end
+$var wire 1 % Y_nand $end
+$var wire 1 & Y_and $end
+$var reg 1 ' A $end
+$var reg 1 ( B $end
+$scope module uut $end
+$var wire 1 ' A $end
+$var wire 1 ( B $end
+$var wire 1 & Y_and $end
+$var wire 1 % Y_nand $end
+$var wire 1 $ Y_nor $end
+$var wire 1 # Y_not $end
+$var wire 1 " Y_or $end
+$var wire 1 ! Y_xor $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0(
+0'
+0&
+1%
+1$
+1#
+0"
+0!
+$end
+#10
+0$
+1"
+1!
+1(
+#20
+0#
+0(
+1'
+#30
+0%
+1&
+0!
+1(
+#40

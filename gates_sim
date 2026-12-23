@@ -1,0 +1,81 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1708-geb2f75a2a-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\Users\inand\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\Users\inand\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\Users\inand\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\Users\inand\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\Users\inand\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\va_math.vpi";
+S_000001d6affbad80 .scope module, "gates_tb" "gates_tb" 2 2;
+ .timescale 0 0;
+v000001d6b0078160_0 .var "A";
+v000001d6b0077be0_0 .var "B";
+v000001d6b0077660_0 .net "Y_and", L_000001d6b0046e50;  1 drivers
+v000001d6b00775b0_0 .net "Y_nand", L_000001d6b006a990;  1 drivers
+v000001d6b0077c90_0 .net "Y_nor", L_000001d6b006aa90;  1 drivers
+v000001d6b0077710_0 .net "Y_not", L_000001d6b0079230;  1 drivers
+v000001d6b0077920_0 .net "Y_or", L_000001d6b0047020;  1 drivers
+v000001d6b00777c0_0 .net "Y_xor", L_000001d6b006a890;  1 drivers
+S_000001d6affbd210 .scope module, "uut" "gates" 2 10, 3 2 0, S_000001d6affbad80;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y_and";
+    .port_info 3 /OUTPUT 1 "Y_or";
+    .port_info 4 /OUTPUT 1 "Y_not";
+    .port_info 5 /OUTPUT 1 "Y_xor";
+    .port_info 6 /OUTPUT 1 "Y_nand";
+    .port_info 7 /OUTPUT 1 "Y_nor";
+L_000001d6b0046e50 .functor AND 1, v000001d6b0078160_0, v000001d6b0077be0_0, C4<1>, C4<1>;
+L_000001d6b0047020 .functor OR 1, v000001d6b0078160_0, v000001d6b0077be0_0, C4<0>, C4<0>;
+L_000001d6b0079230 .functor NOT 1, v000001d6b0078160_0, C4<0>, C4<0>, C4<0>;
+L_000001d6b006a890 .functor XOR 1, v000001d6b0078160_0, v000001d6b0077be0_0, C4<0>, C4<0>;
+L_000001d6b006a910 .functor AND 1, v000001d6b0078160_0, v000001d6b0077be0_0, C4<1>, C4<1>;
+L_000001d6b006a990 .functor NOT 1, L_000001d6b006a910, C4<0>, C4<0>, C4<0>;
+L_000001d6b006aa10 .functor OR 1, v000001d6b0078160_0, v000001d6b0077be0_0, C4<0>, C4<0>;
+L_000001d6b006aa90 .functor NOT 1, L_000001d6b006aa10, C4<0>, C4<0>, C4<0>;
+v000001d6affbd580_0 .net "A", v000001d6b0078160_0;  1 drivers
+v000001d6affbd630_0 .net "B", v000001d6b0077be0_0;  1 drivers
+v000001d6b0046b30_0 .net "Y_and", L_000001d6b0046e50;  alias, 1 drivers
+v000001d6b006a730_0 .net "Y_nand", L_000001d6b006a990;  alias, 1 drivers
+v000001d6b006a7e0_0 .net "Y_nor", L_000001d6b006aa90;  alias, 1 drivers
+v000001d6b0078210_0 .net "Y_not", L_000001d6b0079230;  alias, 1 drivers
+v000001d6b00782c0_0 .net "Y_or", L_000001d6b0047020;  alias, 1 drivers
+v000001d6b0077b30_0 .net "Y_xor", L_000001d6b006a890;  alias, 1 drivers
+v000001d6b0078370_0 .net *"_ivl_12", 0 0, L_000001d6b006aa10;  1 drivers
+v000001d6b0078420_0 .net *"_ivl_8", 0 0, L_000001d6b006a910;  1 drivers
+    .scope S_000001d6affbad80;
+T_0 ;
+    %vpi_call 2 23 "$dumpfile", "gates.vcd" {0 0 0};
+    %vpi_call 2 24 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001d6affbad80 {0 0 0};
+    %vpi_call 2 26 "$monitor", "A=%b B=%b | AND=%b OR=%b NOT=%b XOR=%b NAND=%b NOR=%b", v000001d6b0078160_0, v000001d6b0077be0_0, v000001d6b0077660_0, v000001d6b0077920_0, v000001d6b0077710_0, v000001d6b00777c0_0, v000001d6b00775b0_0, v000001d6b0077c90_0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001d6b0078160_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001d6b0077be0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001d6b0078160_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001d6b0077be0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001d6b0078160_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001d6b0077be0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001d6b0078160_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001d6b0077be0_0, 0, 1;
+    %delay 10, 0;
+    %vpi_call 2 34 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "gates_tb.v";
+    "gates.v";
