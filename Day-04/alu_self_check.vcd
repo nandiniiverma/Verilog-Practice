@@ -1,0 +1,73 @@
+$date
+	Sat Dec 26 21:46:08 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_self_check_tb $end
+$var wire 4 ! Y [3:0] $end
+$var reg 4 " A [3:0] $end
+$var reg 4 # B [3:0] $end
+$var reg 2 $ S [1:0] $end
+$var reg 4 % expected [3:0] $end
+$scope module dut $end
+$var wire 4 & A [3:0] $end
+$var wire 4 ' B [3:0] $end
+$var wire 2 ( S [1:0] $end
+$var reg 4 ) Y [3:0] $end
+$upscope $end
+$scope task check_result $end
+$var reg 4 * a [3:0] $end
+$var reg 4 + b [3:0] $end
+$var reg 4 , exp [3:0] $end
+$var reg 2 - sel [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 -
+b1000 ,
+b11 +
+b101 *
+b1000 )
+b0 (
+b11 '
+b101 &
+b1000 %
+b0 $
+b11 #
+b101 "
+b1000 !
+$end
+#10000
+b10 !
+b10 )
+b10 %
+b1 $
+b1 (
+b10 ,
+b1 -
+#20000
+b1 !
+b1 )
+b1 %
+b10 $
+b10 (
+b1 ,
+b10 -
+#30000
+b111 !
+b111 )
+b111 %
+b11 $
+b11 (
+b111 ,
+b11 -
+#40000
